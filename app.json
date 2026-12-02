@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Emberwood",
+    "slug": "emberwood",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF8EC"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "org.unitedfordiabetes.emberwood"
+    },
+    "android": {
+      "package": "org.unitedfordiabetes.emberwood",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF8EC"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
