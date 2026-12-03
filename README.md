@@ -6,7 +6,7 @@ A United for Diabetes (UFD) project.
 
 ---
 
-## Safety scope — read first
+## Safety scope 
 
 This is a **pre-clinical prototype**. It does not collect, store, display or
 transmit real glucose data.
